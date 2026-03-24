@@ -79,7 +79,14 @@ UNINTER
 ## 🌾 My GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nimsaylt&show_icons=true&theme=tokyonight">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=nimsaylt&show_icons=true&theme=transparent&title_color=74b55c&text_color=ffffff&icon_color=74b55c&hide_border=true&include_all_commits=true&count_private=true" />
+  <br>
+  <img src="https://img.shields.io/badge/Cypress-white?style=flat-square&logo=cypress&logoColor=74b55c" />
+  <img src="https://img.shields.io/badge/Selenium-white?style=flat-square&logo=selenium&logoColor=74b55c" />
+  <img src="https://img.shields.io/badge/Postman-white?style=flat-square&logo=postman&logoColor=74b55c" />
+  <img src="https://img.shields.io/badge/Jest-white?style=flat-square&logo=jest&logoColor=74b55c" />
+  <img src="https://img.shields.io/badge/QA_Automation-white?style=flat-square&logo=testcafe&logoColor=74b55c" />
+  <br>
 </p>
 
 ---
