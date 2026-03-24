@@ -13,7 +13,7 @@
 
 ## 🌻 About Me
 
-Hi! I'm **Yasmin Leite Silvino** 👩‍💻  
+Hi! I'm **Yasmin Leite** 👩‍💻  
 
 🌱 QA Engineer in progress  
 🌾 Passionate about improving software quality  
